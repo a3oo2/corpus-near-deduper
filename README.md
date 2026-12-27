@@ -14,7 +14,13 @@ kept 31, dropped 11 near-duplicates
 corpus/notes.txt:12 ~ corpus/intro.txt:4 (0.93)
 corpus/faq.txt:7 ~ corpus/faq.txt:2 (0.91)
 
-Exit code 0 means the scan completed. Exit code 2 means the flags were bad.
+## Exit codes
+
+| code | meaning |
+| --- | --- |
+| `0` | scan completed |
+| `1` | corpus directory missing |
+| `2` | invalid flags |
 
 ## What it does
 
